@@ -95,12 +95,12 @@ class TodoModelController extends Controller
             return redirect()->route('home.read'); 
     }
 
-        public function viewproductapi(TodoModel $todo,int $id){
-         $todoview = $todo->findOrFail($id);
+        public function viewproductapi(int $id){
+         $todoview = TodoModel::findOrFail($id);
          
-         $item = $todoview->get();
+        //  $item = $todoview->get();
 
-         return response()->json($item);
+         return response()->json($todoview);
         //  return Inertia::render('TodoView');
          }
          public function viewproduct(string $id){

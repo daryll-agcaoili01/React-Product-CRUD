@@ -22,6 +22,7 @@ Route::get('/', function () {
 
 Route::get('/posts',[PostsController::class,'index'])->name('todo.post');
 Route::get('/todolist',[TodoModelController::class,'index'])->name('todo.read');
+Route::post('/todolist',[TodoModelController::class,'store'])->name('todo.post');
 Route::get('/todolist/todoview/api/{id}',[TodoModelController::class,'viewproductapi'])->name('todoviewapi.read');
 Route::get('/todolist/todoview/{id}',[TodoModelController::class,'viewproduct'])->name('todoview.read');
 Route::post('/todolist',[TodoModelController::class,'store'])->name('todo.store');

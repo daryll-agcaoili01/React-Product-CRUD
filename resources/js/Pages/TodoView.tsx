@@ -8,13 +8,16 @@ import { PageProps } from '@/types'
 import { usePage } from '@inertiajs/react'
 
 const TodoView = () => {
-  const {id} = usePage<PageProps>().props
+  const {id} = usePage().props
+   console.log(id)
 const {data:product, isPending, error} = useQuery({
   queryKey:['viewitem',id],
   queryFn:async ()=>{
     const {data} = await axios.get(`http://127.0.0.1:8000/todolist/todoview/api/${id}`)
-    return data
-  }
+    return data 
+  },
+  enabled:!!id,
+  retry:false
 })
  if(error) return "Got error"
  if(isPending) return <span className="loading loading-spinner loading-xl text-primary absolute"></span>

@@ -1,4 +1,4 @@
-    import React, { useState } from 'react'
+    import React, { memo, useState } from 'react'
     import {Heart,Eye} from 'lucide-react'
     import { useRef } from 'react'
     import {motion} from 'framer-motion'
@@ -18,7 +18,7 @@ import { PopoverProps } from '@headlessui/react'
     interface pProp{
         t:pType
     }
-    const ProductCard = ({t}:pProp) => {
+    const ProductCard = memo(({t}:pProp) => {
         
         console.count("Card")
         
@@ -66,6 +66,6 @@ import { PopoverProps } from '@headlessui/react'
     </div>
     </motion.div>
     )
-    }
+    })
 
     export default ProductCard
