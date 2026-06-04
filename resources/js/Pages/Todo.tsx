@@ -28,6 +28,7 @@ import AuthenticatedLayout from '@/Layouts/AuthenticatedLayout';
                                 <div className="overflow-scroll bg-white-400 shadow-sm sm:rounded-lg">
                                     <button className='ms-auto m-3 rounded bg-blue-500 text-white px-2 py-1 absoulte' onClick={()=>window.location.href="/todolist/add"}>ADD</button>
                                     <div className="p-6 text-gray-900">
+                                        Product lists
                                         <ul className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4'>
                                             {todo.map(t =>(
                                                 // <li
