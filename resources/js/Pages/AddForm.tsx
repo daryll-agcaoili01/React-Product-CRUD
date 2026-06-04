@@ -62,7 +62,7 @@ interface createPtype{
                                 <select name="cat" id="">
                                     <option value="fashion">Fashion</option>
                                 </select>
-                                <button type='submit'>Create</button>
+                                <button type='submit' disabled={mutation.isPending}>{mutation.isPending?"Submitting":"Submit"}</button>
                               </form>
                             </div>
                         </div>

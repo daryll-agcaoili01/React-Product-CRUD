@@ -18,7 +18,7 @@ import { PopoverProps } from '@headlessui/react'
     interface pProp{
         t:pType
     }
-    const ProductCard = memo(({t}:pProp) => {
+    const ProductCard = ({t}:pProp) => {
         
         console.count("Card")
         
@@ -66,6 +66,6 @@ import { PopoverProps } from '@headlessui/react'
     </div>
     </motion.div>
     )
-    })
+    }
 
     export default ProductCard
